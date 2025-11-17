@@ -1,0 +1,1 @@
+# et713-20251117-rails-midterm-practice-repo
